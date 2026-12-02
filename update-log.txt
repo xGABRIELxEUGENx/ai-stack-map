@@ -515,3 +515,15 @@
   TLN: 2027-02-25 ? estimat  →  2027-02-25 BMO estimat
   NNE: 2026-11-30 AMC estimat  →  2027-02-18 ? estimat
   trimestriale: 127 reîmprospătate | fără date: -
+
+=== 2026-12-02 16:57 | ai-stack-map-mobile-106.html → ai-stack-map-mobile-107.html | rânduri 162 | fără date: -
+  MRVL: 2026-12-01 ? confirmat  →  2027-03-04 ? estimat
+  CRDO: 2026-12-01 AMC estimat  →  2027-03-03 ? estimat
+  NTAP: 2026-12-01 AMC estimat  →  2027-03-04 ? estimat
+  MDB: 2026-12-01 AMC estimat  →  2027-03-02 ? estimat
+  GTLB: 2026-12-01 AMC estimat  →  2027-03-02 ? estimat
+  OKTA: 2026-12-01 AMC estimat  →  2027-03-03 ? estimat
+  RBRK: 2027-03-18 ? estimat  →  2027-03-11 ? estimat
+  NNE: 2027-02-18 ? estimat  →  2027-02-16 ? estimat
+  OK TradingView vs SEC NTNX 2026-10-31
+  trimestriale: 18 reîmprospătate | fără date: -
