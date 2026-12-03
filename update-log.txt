@@ -527,3 +527,10 @@
   NNE: 2027-02-18 ? estimat  →  2027-02-16 ? estimat
   OK TradingView vs SEC NTNX 2026-10-31
   trimestriale: 18 reîmprospătate | fără date: -
+
+=== 2026-12-03 21:06 | ai-stack-map-mobile-107.html → ai-stack-map-mobile-108.html | rânduri 162 | fără date: -
+  AVERTISMENT TEM: număr de acțiuni (mcap/preț) 1.824e+08 → 2e+08 — verifică
+  SNOW: 2026-12-02 AMC estimat  →  2027-02-24 ? estimat
+  CRM: 2026-12-02 AMC estimat  →  2027-02-24 ? estimat
+  AI: 2026-12-02 AMC estimat  →  2027-03-03 ? estimat
+  trimestriale: 8 reîmprospătate | fără date: -
