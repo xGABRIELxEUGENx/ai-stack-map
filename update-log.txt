@@ -540,3 +540,7 @@
   S: 2026-12-03 AMC estimat  →  2027-03-11 ? estimat
   VEEV: 2026-12-03 AMC estimat  →  2027-03-10 ? estimat
   trimestriale: 7 reîmprospătate | fără date: -
+
+=== 2026-12-05 02:59 | ai-stack-map-mobile-109.html → ai-stack-map-mobile-110.html | rânduri 162 | fără date: -
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
+  trimestriale: 5 reîmprospătate | fără date: -
