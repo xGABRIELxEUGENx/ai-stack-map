@@ -544,3 +544,8 @@
 === 2026-12-05 02:59 | ai-stack-map-mobile-109.html → ai-stack-map-mobile-110.html | rânduri 162 | fără date: -
   AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
   trimestriale: 5 reîmprospătate | fără date: -
+
+=== 2026-12-08 07:13 | ai-stack-map-mobile-110.html → ai-stack-map-mobile-111.html | rânduri 162 | fără date: -
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
+  OK TradingView vs SEC ZS 2026-10-31
+  trimestriale: 113 reîmprospătate | fără date: -
