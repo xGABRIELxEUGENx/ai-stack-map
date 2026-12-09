@@ -549,3 +549,11 @@
   AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
   OK TradingView vs SEC ZS 2026-10-31
   trimestriale: 113 reîmprospătate | fără date: -
+
+=== 2026-12-09 06:00 | ai-stack-map-mobile-111.html → ai-stack-map-mobile-112.html | rânduri 162 | fără date: -
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
+  SNPS: 2026-12-08 AMC estimat  →  2027-02-17 ? estimat
+  OK TradingView vs SEC CRDO 2026-10-31
+  OK TradingView vs SEC DELL 2026-10-30
+  OK TradingView vs SEC RBRK 2026-10-31
+  trimestriale: 17 reîmprospătate | fără date: -
