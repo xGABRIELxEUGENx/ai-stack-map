@@ -565,3 +565,13 @@
   ADBE: 2026-12-09 AMC estimat  →  2027-03-17 ? estimat
   OK TradingView vs SEC SNOW 2026-10-31
   trimestriale: 9 reîmprospătate | fără date: -
+
+=== 2026-12-11 11:02 | ai-stack-map-mobile-113.html → ai-stack-map-mobile-114.html | rânduri 162 | fără date: -
+  AVERTISMENT DELL: număr de acțiuni (mcap/preț) 6.358e+08 → 7.275e+08 — verifică
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
+  AVGO: 2027-03-11 ? estimat  →  2027-03-03 AMC estimat
+  CIEN: 2026-12-10 BMO estimat  →  2027-03-11 ? estimat
+  ADBE: 2027-03-17 ? estimat  →  2027-03-11 ? estimat
+  OK TradingView vs SEC P 2026-11-01
+  OK TradingView vs SEC PATH 2026-10-31
+  trimestriale: 11 reîmprospătate | fără date: -
