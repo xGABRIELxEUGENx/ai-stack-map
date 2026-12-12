@@ -575,3 +575,8 @@
   OK TradingView vs SEC P 2026-11-01
   OK TradingView vs SEC PATH 2026-10-31
   trimestriale: 11 reîmprospătate | fără date: -
+
+=== 2026-12-12 11:21 | ai-stack-map-mobile-114.html → ai-stack-map-mobile-115.html | rânduri 162 | fără date: -
+  AVERTISMENT DELL: Yahoo dă 6.235e+08 acțiuni (mcap/preț), păstrat 7.275e+08 din versiunea anterioară
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
+  trimestriale: 2 reîmprospătate | fără date: -
