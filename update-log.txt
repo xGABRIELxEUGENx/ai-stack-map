@@ -594,3 +594,8 @@
   AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
   OK TradingView vs SEC NVDA 2026-10-25
   trimestriale: 15 reîmprospătate | fără date: -
+
+=== 2026-12-17 01:52 | ai-stack-map-mobile-117.html → ai-stack-map-mobile-118.html | rânduri 162 | fără date: -
+  AVERTISMENT DELL: Yahoo dă 6.235e+08 acțiuni (mcap/preț), păstrat 7.275e+08 din versiunea anterioară
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
+  trimestriale: 2 reîmprospătate | fără date: -
