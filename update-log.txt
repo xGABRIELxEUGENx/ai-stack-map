@@ -614,3 +614,8 @@
   MU: 2026-12-17 AMC estimat  →  2027-03-24 ? estimat
   OK TradingView vs SEC CIEN 2026-10-31
   trimestriale: 12 reîmprospătate | fără date: -
+
+=== 2026-12-22 02:49 | ai-stack-map-mobile-120.html → ai-stack-map-mobile-121.html | rânduri 162 | fără date: -
+  AVERTISMENT DELL: Yahoo dă 6.235e+08 acțiuni (mcap/preț), păstrat 7.275e+08 din versiunea anterioară
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
+  trimestriale: 2 reîmprospătate | fără date: -
