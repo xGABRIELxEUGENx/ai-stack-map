@@ -630,3 +630,6 @@
   AVERTISMENT DELL: Yahoo dă 6.235e+08 acțiuni (mcap/preț), păstrat 7.275e+08 din versiunea anterioară
   AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
   trimestriale: 15 reîmprospătate | fără date: -
+
+=== 2026-12-25 01:34 | ai-stack-map-mobile-123.html → ai-stack-map-mobile-124.html | rânduri 98 | fără date: AAPL, ACLS, ADBE, ADI, AGPU, AI, ALAB, AMAT, AMD, AMKR, AMZN, ANET, ANT, APLD, APP, ARM, ASML, AVGO, BAC, BE, BIL, BRENT, BUG, BWXT, CBRS, CCJ, CDNS, CEG, CIBR, CIEN, CIFR, CLS, COHR, COIN, COP, CORZ, CRDO, CRM, CRWD, CRWV, CSCO, CVX, DDOG, DELL, DIA, DLR, DUOL, ENTG, EQIX, EQT, ESTC, ETN, FORM, FSLR, FTNT, GEV, GFS, GLD, GOOGL, GS, GTLB, HOOD, HPE
+  trimestriale: 8 reîmprospătate | fără date: -
