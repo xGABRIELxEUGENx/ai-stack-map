@@ -653,3 +653,9 @@
   AVERTISMENT DELL: Yahoo dă 6.235e+08 acțiuni (mcap/preț), păstrat 7.275e+08 din versiunea anterioară
   AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.23e+08 din versiunea anterioară
   trimestriale: 15 reîmprospătate | fără date: -
+
+=== 2027-01-01 01:59 | ai-stack-map-mobile-128.html → ai-stack-map-mobile-129.html | rânduri 162 | fără date: -
+  AVERTISMENT DELL: Yahoo dă 6.235e+08 acțiuni (mcap/preț), păstrat 7.275e+08 din versiunea anterioară
+  AVERTISMENT CRM: Yahoo dă 7.96e+08 acțiuni (mcap/preț), păstrat 8.229e+08 din versiunea anterioară
+  SNDK: 2027-02-10 ? estimat  →  2027-01-28 AMC estimat
+  trimestriale: 8 reîmprospătate | fără date: -
