@@ -1,19 +1,20 @@
-# Cross-check metoda B — v129
+# Cross-check metoda B — v130
 
-Rulat: 2027-01-01 02:02 UTC · fișier: `ai-stack-map-mobile-129.html` · tickeri: 162
+Rulat: 2027-01-02 02:11 UTC · fișier: `ai-stack-map-mobile-130.html` · tickeri: 162
 
-**2936 verificări · 2907 OK · 2 erori · 27 diferențe**
+**2936 verificări · 2912 OK · 3 erori · 21 diferențe**
 
 Surse: TradingView scanner (159/162 tickeri cotați) · Yahoo Finance financiare (139 companii verificate; fără comparație: 0 — fără q în fișier sau trimestre lipsă la Yahoo)
 
-## Erori (2)
+## Erori (3)
 
 | Ticker | Câmp | Fișier | Control | Sursă | Notă |
 |---|---|---|---|---|---|
-| DELL | market cap | 2.602e+11 | 224072505818 | TradingView scanner | 16.11% |
+| DELL | market cap | 2.602e+11 | 222975102166 | TradingView scanner | 16.68% |
+| VIX | % zi | 0 | 5.175 | TradingView scanner | 5.18pp (se tranzacționează ~24h; momentul citirii diferă) |
 | XE | venituri 2026-09-30 [SEC] | 66.34 | 51.56 | Yahoo (2026-09-30) | 28.65% Yahoo definește unele cifre diferit (bănci, derivate la energie, ajustări) |
 
-## Diferențe (27)
+## Diferențe (21)
 
 | Ticker | Câmp | Fișier | Control | Sursă | Notă |
 |---|---|---|---|---|---|
@@ -22,21 +23,15 @@ Surse: TradingView scanner (159/162 tickeri cotați) · Yahoo Finance financiare
 | OKLO | FIN trimestru lipsă | 2025-09-30 → 2026-06-30 | ≤ 100 zile | intern | lipsește în SEC și în FIN_PR (nu e IPO recent: verifică sursa) |
 | APP | FIN trimestru lipsă | 2025-09-30 → 2026-03-31 | ≤ 100 zile | intern | lipsește în SEC și în FIN_PR (nu e IPO recent: verifică sursa) |
 | XE | FIN trimestru lipsă | 2025-09-30 → 2026-03-31 | ≤ 100 zile | intern | lipsește în SEC și în FIN_PR (IPO recent: poate fi legitim) |
-| TSM | market cap | 1.76e+12 | 1.704e+12 | TradingView scanner | 3.28% (ADR: prima față de bursa locală) |
-| MPWR | % zi | -1.46 | -1.601 | TradingView scanner | 0.14pp ex-dividend: Yahoo scade ~2.01 din închiderea anterioară; preț(N)/preț(N−1) = TradingView |
-| WOLF | market cap | 1.38e+09 | 1476180716 | TradingView scanner | 6.52% (TradingView: calculat cu o închidere din ultimele 3 zile) |
-| CBRS | market cap | 2.701e+10 | 26180087409 | TradingView scanner | 3.17% |
-| SKHY | market cap | 8.126e+11 | 5.897e+11 | TradingView scanner | 37.80% (ADR: prima față de bursa locală) |
-| CRWV | market cap | 2.904e+10 | 30307425502 | TradingView scanner | 4.18% (TradingView: calculat cu o închidere din ultimele 3 zile) |
-| AGPU | market cap | 7.521e+07 | 78352801 | TradingView scanner | 4.01% (TradingView: calculat cu o închidere din ultimele 3 zile) |
-| MSTR | market cap | 2.824e+10 | 26363358095 | TradingView scanner | 7.12% |
-| IREN | market cap | 5.36e+09 | 5533619995 | TradingView scanner | 3.14% (TradingView: calculat cu o închidere din ultimele 3 zile) |
-| CRM | market cap | 1.255e+11 | 121748197571 | TradingView scanner | 3.10% (mai multe clase de acțiuni: fișierul toate clasele, TradingView doar clasa cotată) |
-| ANT | market cap | 1.93e+12 | 2050041861816 | TradingView scanner | 5.86% (TradingView: calculat cu o închidere din ultimele 3 zile) |
+| TSM | market cap | 1.76e+12 | 1.68e+12 | TradingView scanner | 4.73% (ADR: prima față de bursa locală) |
+| MPWR | % zi | -1.46 | -1.601 | TradingView scanner | 0.14pp |
+| CBRS | market cap | 2.701e+10 | 25487638855 | TradingView scanner | 5.97% |
+| SKHY | market cap | 8.126e+11 | 5.921e+11 | TradingView scanner | 37.25% (ADR: prima față de bursa locală) |
+| MSTR | market cap | 2.824e+10 | 27072913541 | TradingView scanner | 4.31% |
+| CRM | market cap | 1.255e+11 | 121413879028 | TradingView scanner | 3.38% (mai multe clase de acțiuni: fișierul toate clasele, TradingView doar clasa cotată) |
 | CRWD | P/E | 2,246 | 2,895 | TradingView scanner | 22.42% (TTM calculat diferit) |
-| SMR | market cap | 1.17e+09 | 1225215600 | TradingView scanner | 4.51% (TradingView: calculat cu o închidere din ultimele 3 zile) |
-| SFTBY | % zi | -2.31 | -2.156 | TradingView scanner | 0.15pp OTC: agregare volum / închidere de referință diferită între Yahoo și TradingView |
-| SFTBY | market cap | 1.448e+11 | 1.541e+11 | TradingView scanner | 6.09% (ADR: prima față de bursa locală) |
+| SMR | market cap | 1.17e+09 | 1229514598 | TradingView scanner | 4.84% (TradingView: calculat cu o închidere din ultimele 3 zile) |
+| SFTBY | market cap | 1.448e+11 | 1.536e+11 | TradingView scanner | 5.76% (ADR: prima față de bursa locală) |
 | SFTBY | volum | 1.2e+06 | 4593849 | TradingView scanner | 73.88% OTC: agregare volum / închidere de referință diferită între Yahoo și TradingView |
 | WDC | profit net 2026-07-03 [SEC] | 3,195 | 3,069 | Yahoo (2026-06-30) | 4.11% Yahoo definește unele cifre diferit (bănci, derivate la energie, ajustări) |
 | SAP | profit net 2025-12-31 [C] | 1846 | 1,680 | Yahoo (2025-12-31) | 9.88% Yahoo definește unele cifre diferit (bănci, derivate la energie, ajustări) |
